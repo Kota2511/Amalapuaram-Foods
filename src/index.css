@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #faf6f0;
+  --color-cream-deep: #f2ebe0;
+  --color-surface: #ffffff;
+  --color-charcoal: #1e1a16;
+  --color-charcoal-soft: #524a42;
+  --color-muted: #766c62;
+  --color-accent: #e85d04;
+  --color-accent-hover: #c94c00;
+  --color-accent-soft: #fff1e6;
+  --color-accent-border: #f7c7a6;
+  --color-border: #e7dfd3;
+  --color-border-strong: #d6cabc;
+  --color-leaf: #2d6a4f;
+  --color-leaf-soft: #edf7f1;
+  --color-spice: #9b2226;
+  --color-spice-soft: #fdeeee;
+  --color-amber-star: #d97706;
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans:
+    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --shadow-card: 0 2px 10px -2px rgba(30, 26, 22, 0.05), 0 1px 3px 0 rgba(30, 26, 22, 0.04);
+  --shadow-card-hover:
+    0 16px 32px -12px rgba(30, 26, 22, 0.14), 0 4px 10px -4px rgba(30, 26, 22, 0.06);
+  --shadow-elevated: 0 20px 44px -18px rgba(30, 26, 22, 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #f2ebe0 25%, #faf6f0 50%, #f2ebe0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .skeleton-shimmer {
+    animation: none;
+  }
+}

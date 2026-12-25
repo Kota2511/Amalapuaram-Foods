@@ -1,0 +1,27 @@
+{
+  "_comment": "EXAMPLE ONLY — Copy individual verified restaurant entries into restaurantOrderingConfig.json using the restaurant's real Google Place ID. Never guess WhatsApp numbers, menus, prices, or delivery charges.",
+  "version": 1,
+  "restaurants": {
+    "REPLACE_WITH_REAL_GOOGLE_PLACE_ID": {
+      "whatsappNumber": "91XXXXXXXXXX",
+      "whatsappAuthorized": false,
+      "pickupAvailable": true,
+      "deliveryAvailable": false,
+      "deliveryChargeInr": null,
+      "menuLastUpdated": "2026-12-25",
+      "menu": [
+        {
+          "id": "item-example-1",
+          "name": "Verified Dish Name",
+          "description": "Verified short description provided by the restaurant.",
+          "priceInr": 180,
+          "category": "Biryani",
+          "imageUrl": null,
+          "imageType": null,
+          "available": true,
+          "dietary": "unknown"
+        }
+      ]
+    }
+  }
+}
